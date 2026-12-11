@@ -55,7 +55,7 @@ taskflow-api/
 ### 1. Projeyi İndirin
 
 ```bash
-git clone [https://github.com/](https://github.com/)<kullanici-adin>/taskflow-api.git
+git clone https://github.com/aetepeli/taskflow-api.git
 cd taskflow-api
 ```
 
